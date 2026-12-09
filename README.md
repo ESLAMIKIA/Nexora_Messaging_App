@@ -42,7 +42,11 @@
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/42077ce7-e0ae-490e-8fac-c1996a3ff72a" width="180"/>
+  <img
+  src="https://github.com/user-attachments/assets/42077ce7-e0ae-490e-8fac-c1996a3ff72a"
+  alt="Project Preview"
+  style="width:100%; height:200px; display:block; object-fit:cover; border-radius:12px;"
+/>
   <img src="https://github.com/user-attachments/assets/7e5dfcf7-320c-4676-99d8-d4f08f0e0f46" width="180"/>
   <img src="https://github.com/user-attachments/assets/226456da-931b-4443-8bd8-77f5e7d63aa7" width="180"/>
   <img src="https://github.com/user-attachments/assets/839a9581-bb88-4788-a959-45a397237ff7" width="180"/>
